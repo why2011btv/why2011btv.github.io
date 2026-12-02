@@ -55,7 +55,7 @@ img { max-width: 100%; }
 .project-tagline { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.7; }
 .project-tagline a { color: var(--accent); }
 .research-line { margin: .7rem 0 1.35rem; color: var(--text); font-size: 14px; }
-.hero-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; }
+.hero-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .55rem; margin-top: 1.1rem; }
 .btn {
   display: inline-block;
   padding: .38rem .72rem;
